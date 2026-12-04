@@ -6,11 +6,11 @@ import { SITE } from '../config'
 // Team: Namen und Rollen hier eintragen (nur mit Einverständnis der Personen veröffentlichen)
 const TEAM = [
   { name: 'Amir Mait', role: 'Geschäftsführer' },
-  { name: 'Amr Al-Bathigi', role: 'Stellv. Geschäftsführer · Strategie & Partnerschaften' },
+  { name: 'Cyrus Vermani', role: 'Stellv. Geschäftsführer · Strategie & Partnerschaften' },
   { name: 'Yasin Baykal', role: 'Leitung Finanzen' },
   { name: 'Frey Bermann', role: 'Finanzen & Controlling' },
   { name: 'Marie Becker', role: 'Leitung Verwaltung & Organisation' },
-  { name: 'Cyrus Vermani', role: 'Leitung Marketing & Community' },
+  { name: 'Amr Al-Bathigi', role: 'Leitung Marketing & Community' },
 ]
 
 export default function About() {
