@@ -15,8 +15,8 @@ export const SITE = {
   email: 'CopperLearn.gGmbH@gmail.com',
   instagram: 'https://www.instagram.com/copperlearn_ggmbh',
   tiktok: 'https://www.tiktok.com/@copperlearn_ggmbh',
-  // Link zur Nachhilfe-App (Login, Suche, Buchung). Bis die neue App live ist: bisherige Base44-App.
-  appUrl: 'https://coper-learn-hub.base44.app',
+  // Link zur Nachhilfe-App (Login, Suche, Buchung).
+  appUrl: 'https://copperlearn-app.vercel.app',
   iwJuniorUrl: 'https://www.iwjunior.de',
   adsenseClient: 'ca-pub-6538330277297234',
   // Anteilscheine laut IW-JUNIOR-Vorlage
