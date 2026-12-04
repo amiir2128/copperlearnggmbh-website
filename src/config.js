@@ -8,7 +8,7 @@ export const SITE = {
   // Vertretungsberechtigte (Impressum, Datenschutz, AGB)
   representatives: [
     { name: 'Amir Mait', role: 'Geschäftsführer' },
-    { name: 'Amr Al-Bathigi', role: 'Stellvertretender Geschäftsführer' },
+    { name: 'Cyrus Vermani', role: 'Stellvertretender Geschäftsführer' },
   ],
   teacher: 'Julia Kapraun',
   city: '22850 Norderstedt',
