@@ -1,8 +1,8 @@
 import LegalLayout from '../components/LegalLayout'
 import { SITE } from '../config'
+import { openConsentSettings } from '../consent'
 
 export default function Datenschutz() {
-  const reopen = () => window.dispatchEvent(new Event('cl-open-consent'))
   return (
     <LegalLayout title="Datenschutzerklärung" intro="Wir nehmen den Schutz deiner Daten ernst. Hier erklären wir verständlich, welche Daten wir verarbeiten, warum und welche Rechte du hast.">
       <h2>1. Verantwortlicher</h2>
@@ -27,11 +27,11 @@ export default function Datenschutz() {
       <p>Die Verbindung ist per TLS (HTTPS) verschlüsselt. Wir binden keine externen Schriftarten ein.</p>
 
       <h2>4. Cookies und Einwilligung</h2>
-      <p>Beim ersten Besuch fragen wir in einem Banner, ob du Werbe-Cookies erlaubst. Deine Auswahl speichern wir im lokalen Speicher deines Browsers (Schlüssel „cl-consent“). Das ist technisch notwendig (§ 25 Abs. 2 Nr. 2 TDDDG). Alle nicht notwendigen Cookies setzen wir nur mit deiner Einwilligung (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Du kannst deine Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen: <button onClick={reopen} className="link">Cookie-Einstellungen öffnen</button>.</p>
+      <p>Beim ersten Besuch fragen wir dich, ob du Cookies und ähnliche Technologien für Werbung erlaubst. Für diese Abfrage nutzen wir die Einwilligungsverwaltung „Datenschutz und Mitteilungen“ von Google (Google Ireland Limited), eine von Google zertifizierte Consent-Management-Plattform nach dem IAB Transparency &amp; Consent Framework (TCF). Deine Auswahl wird in einem Cookie bzw. im lokalen Speicher deines Browsers gespeichert; das ist technisch notwendig, um sie zu beachten (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. c DSGVO). Alle nicht notwendigen Cookies werden nur mit deiner Einwilligung gesetzt (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Du kannst deine Einwilligung jederzeit mit Wirkung für die Zukunft ändern oder widerrufen: <button onClick={openConsentSettings} className="link">Datenschutz-Einstellungen öffnen</button>.</p>
 
       <h2>5. Google AdSense</h2>
       <p>Wir finanzieren unsere Schülerfirma teilweise über Werbung von Google AdSense. Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.</p>
-      <p>Wir nutzen den Google Consent Mode. Ohne deine Einwilligung werden keine Werbe-Cookies gesetzt; Google kann dann höchstens nicht personalisierte Anzeigen ausspielen und dabei technisch notwendige Daten (z. B. IP-Adresse, Browserinformationen) verarbeiten. Mit deiner Einwilligung setzt Google Cookies und ähnliche Technologien, um Anzeigen zu personalisieren und ihre Wirkung zu messen. Dabei können Daten an Google LLC in den USA übermittelt werden; Google ist unter dem EU-US Data Privacy Framework zertifiziert.</p>
+      <p>Wir nutzen die oben genannte Einwilligungsverwaltung und den Google Consent Mode. Ohne deine Einwilligung werden keine Werbe-Cookies gesetzt; Google kann dann höchstens nicht personalisierte Anzeigen ausspielen und dabei technisch notwendige Daten (z. B. IP-Adresse, Browserinformationen) verarbeiten. Mit deiner Einwilligung setzt Google Cookies und ähnliche Technologien, um Anzeigen zu personalisieren und ihre Wirkung zu messen. Dabei können Daten an Google LLC in den USA übermittelt werden; Google ist unter dem EU-US Data Privacy Framework zertifiziert.</p>
       <p>Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Mehr Informationen: <a href="https://policies.google.com/technologies/ads?hl=de" target="_blank" rel="noopener noreferrer">So verwendet Google Cookies in der Werbung</a> und <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>. Personalisierte Werbung kannst du außerdem unter <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">adssettings.google.com</a> verwalten.</p>
 
       <h2>6. Kontakt per E-Mail</h2>

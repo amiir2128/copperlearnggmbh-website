@@ -14,22 +14,18 @@
     <meta property="og:image" content="/og-image.jpg" />
     <meta property="og:type" content="website" />
 
-    <!-- Google Consent Mode v2: Standardmäßig ist alles abgelehnt, bis im Cookie-Banner zugestimmt wird. -->
+    <!-- Google Consent Mode v2: Standardmäßig ist alles abgelehnt. Die Einwilligung holt Googles
+         Einwilligungsverwaltung („Datenschutz und Mitteilungen“ in AdSense) ein und aktualisiert diese Werte. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      (function () {
-        var granted = false;
-        try { var c = JSON.parse(localStorage.getItem('cl-consent') || 'null'); granted = !!(c && c.ads); } catch (e) {}
-        gtag('consent', 'default', {
-          ad_storage: granted ? 'granted' : 'denied',
-          ad_user_data: granted ? 'granted' : 'denied',
-          ad_personalization: granted ? 'granted' : 'denied',
-          analytics_storage: 'denied',
-          wait_for_update: 500
-        });
-        (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = granted ? 0 : 1;
-      })();
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        wait_for_update: 500
+      });
     </script>
     <!-- Google AdSense (Code-Snippet aus dem AdSense-Konto) -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6538330277297234"
