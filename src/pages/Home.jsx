@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import { ArrowRight, ArrowUpRight, Search, CalendarCheck, Video, ClipboardCheck, MessageCircle, Star, ShieldCheck, Euro, GraduationCap, Users, Rocket, Instagram } from 'lucide-react'
 import { Reveal, TikTokIcon } from '../components/ui'
 import { SITE } from '../config'
+import AppLink from '../components/AppLink'
 
 const FEATURES = [
   { icon: Search, title: 'Finden statt suchen', text: 'Filter nach Fach, Klassenstufe, Preis, Bewertung, Format und Verfügbarkeit.' },
@@ -48,9 +49,15 @@ export default function Home() {
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7, duration: 0.9 }}
             className="mt-10 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-            <a href={SITE.appUrl} className="btn-light">Nachhilfe finden <ArrowUpRight className="h-4 w-4" /></a>
-            <a href={SITE.appUrl} className="btn border border-white/25 text-white hover:bg-white/10">Nachhilfe geben</a>
+            <AppLink className="btn-light">Nachhilfe finden <ArrowUpRight className="h-4 w-4" /></AppLink>
+            <AppLink className="btn border border-white/25 text-white hover:bg-white/10">Nachhilfe geben</AppLink>
           </motion.div>
+          {!SITE.appLive && (
+            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9, duration: 0.9 }}
+              className="mt-5 inline-flex items-center gap-2 text-sm text-brand-100/80">
+              <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" /> Unsere App ist in Entwicklung und startet bald.
+            </motion.p>
+          )}
         </motion.div>
       </section>
 
@@ -87,7 +94,7 @@ export default function Home() {
               <li>• Kostenlose und bezahlte Angebote</li>
               <li>• Aufgaben, Materialien und Fortschritt an einem Ort</li>
             </ul>
-            <a href={SITE.appUrl} className="btn-primary mt-7">Tutor:in finden <ArrowRight className="h-4 w-4" /></a>
+            <AppLink className="btn-primary mt-7">Tutor:in finden <ArrowRight className="h-4 w-4" /></AppLink>
           </div>
         </Reveal>
         <Reveal delay={0.1}>
@@ -100,7 +107,7 @@ export default function Home() {
               <li>• 90 % des Preises gehen an dich</li>
               <li>• Erfahrung sammeln, die sich in jedem Lebenslauf gut macht</li>
             </ul>
-            <a href={SITE.appUrl} className="btn-light mt-7">Tutor:in werden <ArrowRight className="h-4 w-4" /></a>
+            <AppLink className="btn-light mt-7">Tutor:in werden <ArrowRight className="h-4 w-4" /></AppLink>
           </div>
         </Reveal>
       </section>

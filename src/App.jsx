@@ -14,6 +14,7 @@ import Datenschutz from './pages/Datenschutz'
 import AGB from './pages/AGB'
 import Widerruf from './pages/Widerruf'
 import NotFound from './pages/NotFound'
+import ComingSoon from './pages/ComingSoon'
 
 const TITLES = {
   '/': 'CopperLearn – Lernen verbindet',
@@ -25,6 +26,7 @@ const TITLES = {
   '/datenschutz': 'Datenschutzerklärung · CopperLearn',
   '/agb': 'AGB · CopperLearn',
   '/widerruf': 'Widerrufsbelehrung · CopperLearn',
+  '/app': 'App startet bald · CopperLearn',
 }
 
 export default function App() {
@@ -50,6 +52,7 @@ export default function App() {
             <Route path="/datenschutz" element={<Datenschutz />} />
             <Route path="/agb" element={<AGB />} />
             <Route path="/widerruf" element={<Widerruf />} />
+            <Route path="/app" element={<ComingSoon />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </motion.main>
