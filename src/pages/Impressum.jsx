@@ -31,7 +31,7 @@ export default function Impressum() {
       <p>CopperLearn ist eine Schülerinitiative und keine offizielle Einrichtung, App oder Website des {SITE.school}s.</p>
 
       <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
-      <p>{SITE.representatives.map((r) => r.name).join(' und ')}, {SITE.street}, {SITE.city}</p>
+      <p>{SITE.mstvResponsible}, {SITE.street}, {SITE.city}</p>
 
       <h2>Verbraucherstreitbeilegung</h2>
       <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>

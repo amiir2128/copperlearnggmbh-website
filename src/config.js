@@ -10,6 +10,8 @@ export const SITE = {
     { name: 'Amir Mait', role: 'Geschäftsführer' },
     { name: 'Cyrus Vermani', role: 'Stellvertretender Geschäftsführer' },
   ],
+  // Verantwortlich nach § 18 Abs. 2 MStV (muss volljährig sein)
+  mstvResponsible: 'Amir Mait',
   teacher: 'Julia Kapraun',
   city: '22850 Norderstedt',
   email: 'CopperLearn.gGmbH@gmail.com',

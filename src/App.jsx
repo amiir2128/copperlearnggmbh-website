@@ -3,7 +3,6 @@ import { Route, Routes, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import Header from './components/Header'
 import Footer from './components/Footer'
-import CookieBanner from './components/CookieBanner'
 import Home from './pages/Home'
 import HowItWorks from './pages/HowItWorks'
 import About from './pages/About'
@@ -58,7 +57,6 @@ export default function App() {
         </motion.main>
       </AnimatePresence>
       <Footer />
-      <CookieBanner />
     </>
   )
 }

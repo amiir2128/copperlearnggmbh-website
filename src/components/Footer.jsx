@@ -2,9 +2,9 @@ import { Link } from 'react-router-dom'
 import { Instagram, Mail } from 'lucide-react'
 import { Logo, TikTokIcon } from './ui'
 import { SITE } from '../config'
+import { openConsentSettings } from '../consent'
 
 export default function Footer() {
-  const reopen = () => window.dispatchEvent(new Event('cl-open-consent'))
   return (
     <footer className="mt-24 border-t border-line bg-surface/60" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
       <div className="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
@@ -25,7 +25,7 @@ export default function Footer() {
         </div>
         <FooterCol title="Entdecken" links={[['/so-funktionierts', "So funktioniert's"], ['/ueber-uns', 'Über uns'], ['/investieren', 'Anteilscheine'], ['/kontakt', 'Kontakt']]} />
         <FooterCol title="Rechtliches" links={[['/impressum', 'Impressum'], ['/datenschutz', 'Datenschutz'], ['/agb', 'AGB'], ['/widerruf', 'Widerrufsbelehrung']]}>
-          <li><button onClick={reopen} className="text-sm text-muted hover:text-brand-600">Cookie-Einstellungen</button></li>
+          <li><button onClick={openConsentSettings} className="text-sm text-muted hover:text-brand-600">Datenschutz-Einstellungen</button></li>
         </FooterCol>
         <div>
           <h3 className="text-sm font-semibold">Kontakt</h3>
