@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Menu, X, ArrowUpRight } from 'lucide-react'
 import { Logo } from './ui'
 import { SITE } from '../config'
+import AppLink from './AppLink'
 
 const NAV = [
   { to: '/', label: 'Start' },
@@ -46,9 +47,9 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <a href={SITE.appUrl} className="btn-primary hidden !px-5 !py-2.5 !text-sm sm:inline-flex">
-            Zur App <ArrowUpRight className="h-4 w-4" />
-          </a>
+          <AppLink className="btn-primary hidden !px-5 !py-2.5 !text-sm sm:inline-flex">
+            {SITE.appLive ? 'Zur App' : 'App startet bald'} <ArrowUpRight className="h-4 w-4" />
+          </AppLink>
           <button onClick={() => setOpen((o) => !o)} className={`grid h-10 w-10 place-items-center rounded-full ${onDark ? 'text-white' : 'text-ink'} hover:bg-brand-100 dark:hover:bg-brand-900/50 lg:hidden`}
             aria-label={open ? 'Menü schließen' : 'Menü öffnen'} aria-expanded={open}>
             {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -67,7 +68,7 @@ export default function Header() {
                 </motion.li>
               ))}
               <motion.li initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="pt-6">
-                <a href={SITE.appUrl} className="btn-primary w-full">Zur App <ArrowUpRight className="h-4 w-4" /></a>
+                <AppLink className="btn-primary w-full">{SITE.appLive ? 'Zur App' : 'App startet bald'} <ArrowUpRight className="h-4 w-4" /></AppLink>
               </motion.li>
             </ul>
           </motion.nav>

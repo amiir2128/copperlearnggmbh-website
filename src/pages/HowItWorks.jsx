@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react'
 import { PageHero, Reveal } from '../components/ui'
 import Faq from '../components/Faq'
 import { SITE } from '../config'
+import AppLink from '../components/AppLink'
 
 const STUDENT = [
   ['Registrieren', 'Konto mit E-Mail oder Google anlegen und E-Mail-Adresse bestätigen.'],
@@ -58,7 +59,7 @@ export default function HowItWorks() {
 
       <section className="container-x mt-20 text-center">
         <Reveal>
-          <a href={SITE.appUrl} className="btn-primary">Jetzt starten <ArrowUpRight className="h-4 w-4" /></a>
+          <AppLink className="btn-primary">{SITE.appLive ? 'Jetzt starten' : 'Zum App-Start'} <ArrowUpRight className="h-4 w-4" /></AppLink>
         </Reveal>
       </section>
     </>

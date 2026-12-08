@@ -17,6 +17,9 @@ export const SITE = {
   tiktok: 'https://www.tiktok.com/@copperlearn_ggmbh',
   // Link zur Nachhilfe-App (Login, Suche, Buchung).
   appUrl: 'https://copperlearn-app.vercel.app',
+  // false = App noch in Entwicklung: Alle App-Buttons führen zur Seite /app
+  // („App startet bald“). Sobald die App fertig ist, auf true setzen.
+  appLive: false,
   iwJuniorUrl: 'https://www.iwjunior.de',
   adsenseClient: 'ca-pub-6538330277297234',
   // Anteilscheine laut IW-JUNIOR-Vorlage
